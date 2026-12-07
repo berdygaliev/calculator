@@ -1,0 +1,6 @@
+{
+  "name": "Calibron Calculator",
+  "description": "A precision standard and scientific calculator with interactive calculation tape, memory registers, and full keyboard support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
